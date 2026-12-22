@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Streaker App Privacy Policy - Learn how we protect your health and fitness data">
+    <meta name="description" content="Streaker App Privacy Policy - How Streaker collects, uses and protects your data">
     <title>Streaker - Privacy Policy</title>
     <style>
         * {
@@ -113,19 +113,22 @@
     <div class="container">
         <header>
             <h1>Streaker Privacy Policy</h1>
-            <p class="last-updated">Last updated: December 2024</p>
+            <p class="last-updated">Last updated: 23 December 2026</p>
         </header>
 
         <section>
             <h2>1. Information We Collect</h2>
-            <p>We collect information you provide directly to us, such as when you create an account, update your profile, or use our fitness tracking features.</p>
+            <p>We collect information you provide directly to us, such as when you create an account, update your profile, or use our nutrition tracking features.</p>
             <p>This includes:</p>
             <ul>
                 <li>Personal information (name, email address)</li>
-                <li>Health and fitness data (steps, heart rate, calories burned, sleep patterns)</li>
-                <li>Photos of meals for nutrition tracking</li>
+                <li>Meals you log: name, calories, protein, carbs, fat, meal type and time</li>
+                <li>Meal photos and typed meal descriptions you choose to send for an AI estimate (used for the estimate only, not stored)</li>
+                <li>Weight entries and workouts you log</li>
+                <li>Questions you ask the AI coach</li>
                 <li>Device information and usage data</li>
             </ul>
+            <p>NOTE: We do NOT collect steps, heart rate, sleep, or any automatic fitness data from trackers.</p>
         </section>
 
         <section>
@@ -134,9 +137,10 @@
             <ul>
                 <li>Provide and maintain our fitness tracking services</li>
                 <li>Personalize your experience and provide recommendations</li>
-                <li>Analyze your health and fitness progress</li>
-                <li>Process nutrition data from meal photos</li>
-                <li>Send you important updates about the service</li>
+                <li>Show your fitness progress and streaks</li>
+                <li>Estimate nutrition from a meal photo or description, when you ask</li>
+                <li>Answer your questions in the AI coach</li>
+                <li>Credit invites when a friend joins with your code</li>
                 <li>Improve our app and develop new features</li>
             </ul>
         </section>
@@ -149,18 +153,18 @@
                 <li>Analyzing food content to provide nutritional information</li>
                 <li>Helping you log your daily caloric intake</li>
             </ul>
-            <p>Photos are processed to extract nutritional data and are not shared with third parties for any other purpose. You can disable camera access at any time in your device settings.</p>
+            <p>A meal photo is sent to Google Gemini only to estimate its nutrition, and is not stored by Streaker. Weigh-in photos for challenges are stored privately (see 6.1). You can disable camera access at any time in your device settings.</p>
         </section>
 
         <section>
-            <h2>4. Health Data Privacy</h2>
-            <p>Your health and fitness data is extremely important to us:</p>
+            <h2>4. Your Nutrition and Weight Data Privacy</h2>
+            <p>Your nutrition and weight data is extremely important to us:</p>
             <ul>
-                <li>We sync with Android Health Connect and Apple HealthKit with your permission</li>
-                <li>Health data is encrypted and stored securely</li>
-                <li>We never sell your health information to third parties</li>
-                <li>You can delete your health data at any time</li>
-                <li>Data is used only to provide you with personalized fitness insights</li>
+                <li>All nutrition and weight data is entered by you</li>
+                <li>Your data is encrypted and stored securely in our database</li>
+                <li>We never sell your nutrition or weight information to third parties</li>
+                <li>You can delete all your data at any time through the app</li>
+                <li>Data is used only to provide you with nutrition insights and track your progress</li>
             </ul>
         </section>
 
@@ -168,9 +172,8 @@
             <h2>5. Data Security</h2>
             <p>We implement appropriate security measures to protect your personal information:</p>
             <ul>
-                <li>End-to-end encryption for sensitive data</li>
-                <li>Secure cloud storage with industry-standard protocols</li>
-                <li>Regular security audits and updates</li>
+                <li>Encryption in transit (HTTPS/TLS) and at rest</li>
+                <li>Database access rules so each account can only read its own data</li>
                 <li>Limited access to personal data by our team</li>
             </ul>
         </section>
@@ -180,50 +183,52 @@
             <p>We work with trusted third-party services:</p>
             <ul>
                 <li>Supabase for secure data storage and authentication</li>
-                <li>Google AI (Gemini) for nutrition analysis from meal photos</li>
-                <li>Firebase Analytics for anonymized usage statistics</li>
-                <li>Firebase Cloud Messaging for push notifications</li>
+                <li>Google Gemini (AI): meal photos and descriptions you send for an estimate, and AI coach questions together with a short summary of your training (goal, recent sessions). Sent from our server; Google processes them to produce the answer.</li>
+                <li>YouTube: exercise form videos are embedded from YouTube. When you play one, Google/YouTube receives your device and network information (such as your IP address) under Google&#x27;s privacy policy.</li>
+                <li>Firebase Analytics: app usage, plus your fitness goal, activity level, age group and BMI category, to understand how the app is used</li>
+                <li>Google Play Install Referrer: tells the app which invite link it was installed from, so the invite can be credited</li>
+                <li>Firebase Cloud Messaging: delivery of notifications</li>
             </ul>
-            <p>These services are bound by strict privacy agreements and cannot use your data for their own purposes.</p>
+            <p>These providers process data on our behalf only to deliver these features.</p>
         </section>
 
-        <div class="highlight-box">
-            <h3>6.1 Data Safety Declaration</h3>
-            <p><strong>COLLECTED DATA:</strong></p>
+        <section>
+            <h2>6.1 Data Safety Declaration</h2>
+            <p>COLLECTED DATA:</p>
             <ul>
                 <li>Personal Info: Email address, name, profile photo</li>
-                <li>Health & Fitness: Steps, heart rate, calories, sleep, weight, workouts</li>
-                <li>Photos: Meal photos for nutrition analysis only</li>
-                <li>Usage Data: App interactions, feature usage (anonymized)</li>
+                <li>Nutrition Data: Meal photos, calories, macronutrients (protein, fat, carbs)</li>
+                <li>Weight Data: Weight entries (manually entered by you)</li>
+                <li>Workout Data: Exercises, sets, reps and weights you log</li>
+                <li>Challenge Data (only if you join a challenge): scale photos and weights from weigh-ins, your challenge goal, and invite codes</li>
+                <li>Usage Data: App interactions and feature usage</li>
             </ul>
-            
-            <p><strong>DATA SHARING:</strong></p>
+            <p>All nutrition and weight data is entered by you.</p>
+            <p>DATA SHARING:</p>
             <ul>
                 <li>Supabase: Securely stores all your data (encrypted)</li>
-                <li>Google AI: Analyzes meal photos (not permanently stored)</li>
-                <li>Firebase: Anonymized analytics only</li>
+                <li>Google Gemini: meal photos, meal descriptions and coach questions, to produce estimates and answers (not stored by Streaker)</li>
+                <li>Google/YouTube: when you play an exercise video</li>
+                <li>Firebase: usage analytics and notifications</li>
+                <li>Challenges: other participants see only your leaderboard name (first name and last initial, or a name you choose) and your % progress. Your weight and scale photos are never shown to them; photos are stored privately and seen only by you and the Streaker review team to verify winners.</li>
             </ul>
-            
-            <p><strong>DATA SECURITY:</strong></p>
+            <p>DATA SECURITY:</p>
             <ul>
                 <li>All data encrypted in transit (HTTPS/TLS)</li>
-                <li>Health data encrypted at rest</li>
+                <li>User data encrypted at rest</li>
                 <li>You can delete all data anytime</li>
                 <li>We NEVER sell your personal information</li>
                 <li>We do NOT use data for advertising</li>
             </ul>
-        </div>
+        </section>
 
-        <div class="highlight-box">
-            <h3>6.2 Why We Need Permissions</h3>
-            <ul>
-                <li><strong>CAMERA:</strong> Take photos of meals for AI nutrition analysis</li>
-                <li><strong>HEALTH DATA:</strong> Sync steps, heart rate, sleep from Health Connect</li>
-                <li><strong>NOTIFICATIONS:</strong> Send streak reminders and achievement alerts</li>
-                <li><strong>STORAGE:</strong> Save meal photos temporarily during analysis</li>
-            </ul>
+        <section>
+            <h2>6.2 Why We Need Permissions</h2>
+            <p>CAMERA: Take photos of meals for AI nutrition analysis</p>
+            <p>NOTIFICATIONS: Only if you allow them, for reminders</p>
+            <p>Photos you choose from your gallery are selected through the system photo picker, which needs no storage permission.</p>
             <p>All permissions can be revoked anytime in device Settings.</p>
-        </div>
+        </section>
 
         <section>
             <h2>7. Your Rights and Choices</h2>
@@ -233,60 +238,56 @@
                 <li>Correct inaccurate information</li>
                 <li>Delete your account and associated data</li>
                 <li>Opt out of non-essential communications</li>
-                <li>Control permissions for camera and health data access</li>
+                <li>Control camera and notification permissions in your device settings</li>
             </ul>
         </section>
 
         <section>
             <h2>7.1 Account Deletion</h2>
             <p>You have the right to delete your account and all associated data at any time.</p>
-            
-            <p><strong>To delete your account:</strong></p>
+            <p>To delete your account:</p>
             <ul>
-                <li>Go to Profile > Settings > Delete Account</li>
-                <li>Confirm your decision in the dialog</li>
+                <li>Go to Profile &gt; Account &gt; Delete account</li>
+                <li>Confirm your decision</li>
+                <li>Without the app, email us from your account&#x27;s email address and we will delete it</li>
                 <li>Your account will be permanently deleted immediately</li>
             </ul>
-            
-            <p><strong>What gets deleted:</strong></p>
+            <p>What gets deleted:</p>
             <ul>
                 <li>Your profile and account credentials</li>
-                <li>All health and fitness data</li>
-                <li>Nutrition history and meal photos</li>
-                <li>Workout logs and templates</li>
-                <li>Achievements and streak progress</li>
-                <li>Premium membership (no refunds)</li>
+                <li>Meals, weight entries and workouts</li>
+                <li>Weigh-in photos, challenge entries and your profile photo</li>
+                <li>Coach history, achievements and streaks</li>
             </ul>
-            
-            <p>Please note that account deletion is irreversible. You can also contact us at novatrient@gmail.com for assistance.</p>
+            <p>Please note that account deletion is irreversible. You can also contact us at <a href="mailto:novatrient@gmail.com">novatrient@gmail.com</a> for assistance.</p>
         </section>
 
         <section>
-            <h2>8. Children's Privacy</h2>
+            <h2>8. Children&#x27;s Privacy</h2>
             <p>Our service is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.</p>
         </section>
 
         <section>
             <h2>9. Changes to This Policy</h2>
-            <p>We may update this privacy policy from time to time. We will notify you of any changes by posting the new privacy policy in the app and updating the "Last updated" date. Your continued use of the service after any changes constitutes acceptance of the updated policy.</p>
+            <p>We may update this privacy policy from time to time. We will notify you of any changes by posting the new privacy policy in the app and updating the &quot;Last updated&quot; date. Your continued use of the service after any changes constitutes acceptance of the updated policy.</p>
         </section>
 
-        <div class="contact-info">
-            <h3>10. Contact Information</h3>
+        <section>
+            <h2>10. Contact Information</h2>
             <p>If you have any questions about this privacy policy or our privacy practices, please contact us:</p>
-            <p><strong>Email:</strong> novatrient@gmail.com<br>
-            <strong>Address:</strong> Bangalore, India</p>
+            <p>Email: <a href="mailto:novatrient@gmail.com">novatrient@gmail.com</a></p>
+            <p>Address: Bangalore, India</p>
             <p>We are committed to protecting your privacy and will respond to your inquiries promptly.</p>
-        </div>
+        </section>
 
         <div class="highlight-box">
-            <h3>Your Privacy Matters</h3>
-            <p>We are committed to transparency and giving you control over your data. This privacy policy explains exactly how we handle your information and protect your privacy.</p>
+            <h3>Delete your account</h3>
+            <p>See <a href="delete-account.html">how to delete your Streaker account and data</a>, with or without the app.</p>
         </div>
 
         <footer>
-            <p>&copy; 2024 Streaker. All rights reserved.</p>
-            <p>This privacy policy is effective as of the date stated above.</p>
+            <p>&copy; 2026 Streaker. All rights reserved.</p>
+            <p>This privacy policy is effective as of the date stated above. The same policy is shown in the app.</p>
         </footer>
     </div>
 </body>
