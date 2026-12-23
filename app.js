@@ -249,8 +249,7 @@ function initLiveCounter() {
     const counter = document.getElementById('liveCounter');
     if (!counter) return;
 
-    // Keep the "Coming Soon" text static - no animation needed for launch page
-    counter.textContent = 'Coming Soon';
+    counter.textContent = 'Live';
 }
 
 // Scroll Animations using GSAP
